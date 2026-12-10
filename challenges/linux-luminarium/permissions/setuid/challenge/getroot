@@ -1,4 +1,9 @@
 #!/usr/bin/exec-suid --real -- /bin/bash -p
 
-fold -s <<< "SUCCESS! You have set the suid bit on this program, and it is running as root! Here is your shell..."
+if (( EUID == 0 )); then
+    echo "SUCCESS! Here is your root shell..."
+else
+    echo "Set the SUID bit on /challenge/getroot, then run it again." >&2
+fi
+
 exec /bin/bash
