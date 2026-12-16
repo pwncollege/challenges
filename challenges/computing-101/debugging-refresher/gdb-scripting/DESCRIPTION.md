@@ -1,5 +1,5 @@
 We write code in order to express an idea which can be reproduced and refined.
-We can think of our analysis as a program which injests the target to be analyzed as data.
+We can think of our analysis as a program which ingests the target to be analyzed as data.
 As the saying goes, code is data and data is code.
 
 While using gdb interactively as we've done with the past levels is incredibly powerful, another powerful tool is gdb scripting.
